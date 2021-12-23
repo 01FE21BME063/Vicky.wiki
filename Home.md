@@ -1,12 +1,6 @@
-Welcome to the Vicky wiki!
-1.Name:-Shesh
-Adress:-Hubli
-Hobby:-playing games
-
-2.Name:-Pradeep
-Adress:-Koppal
-Hobby:-playing cricket
-
-3.Name:-Omkar
-Adress:-Gadag
-Hobby:-Reading book
+Welcome to vicky wiki
+|Sl.no|Name|Adress|Hobbies|
+|-----|-------|------|---------------|
+|  1. | Omkar |Gadag | playing tabla |
+|  2. | Shesh |Hubli | playing games |
+|  3. |pradeep|koppal|playing cricket|
